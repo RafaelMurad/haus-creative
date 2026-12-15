@@ -43,8 +43,9 @@ export default function About() {
               <p>
                 Led by Vitor Milito, a Creative &amp; Design Director with a background shaped between Milan and London, the studio combines European visual culture with strategic brand thinking to build brands from inception, reposition established businesses and direct international campaigns across multiple markets.
               </p>
+              {/* "Yves Saint Laurent Beauty" (after Bucherer) hidden with the YSL case per Vitor 2026-12-15 — restore together. */}
               <p>
-                Our work has included projects for Rolex, Hublot, Breitling, Swarovski, Bucherer, Yves Saint Laurent Beauty, Victoria Beckham Beauty, SK-II, Harrods, Formula 1, Mercedes-Benz and Bugatti, among others.
+                Our work has included projects for Rolex, Hublot, Breitling, Swarovski, Bucherer, Victoria Beckham Beauty, SK-II, Harrods, Formula 1, Mercedes-Benz and Bugatti, among others.
               </p>
               <p>
                 Operating across Europe, the Middle East, LATAM and APAC, Studio Haus Creative delivers Brand Strategy, Creative Direction, Visual Identity, Campaign Development and high-end content systems for global luxury audiences.
